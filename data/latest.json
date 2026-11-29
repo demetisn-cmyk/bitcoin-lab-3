@@ -4,112 +4,12 @@
   "source_switch_detected": false,
   "historical_observation_provenance": "unknown_before_observation_level_tracking",
   "currency": "EUR",
-  "last_updated": "2026-11-28T14:13:07+00:00",
+  "last_updated": "2026-11-29T14:15:26+00:00",
   "intraday_status": "ok",
   "intraday_error": null,
   "hourly_source": "Kraken spot OHLC · 1h",
-  "hourly_updated_at": "2026-11-28T18:57:38+00:00",
+  "hourly_updated_at": "2026-11-29T14:15:26+00:00",
   "hourly_prices": [
-    {
-      "time_utc": "2026-11-21T18:00+00:00",
-      "close": 54855.0,
-      "volume_btc": 28.09821702
-    },
-    {
-      "time_utc": "2026-11-21T19:00+00:00",
-      "close": 55061.3,
-      "volume_btc": 74.81116129
-    },
-    {
-      "time_utc": "2026-11-21T20:00+00:00",
-      "close": 55108.9,
-      "volume_btc": 48.9039467
-    },
-    {
-      "time_utc": "2026-11-21T21:00+00:00",
-      "close": 55130.4,
-      "volume_btc": 19.42745535
-    },
-    {
-      "time_utc": "2026-11-21T22:00+00:00",
-      "close": 54825.8,
-      "volume_btc": 29.19804929
-    },
-    {
-      "time_utc": "2026-11-21T23:00+00:00",
-      "close": 54887.2,
-      "volume_btc": 11.24602384
-    },
-    {
-      "time_utc": "2026-11-22T00:00+00:00",
-      "close": 54888.4,
-      "volume_btc": 8.42944854
-    },
-    {
-      "time_utc": "2026-11-22T01:00+00:00",
-      "close": 54798.2,
-      "volume_btc": 4.62341932
-    },
-    {
-      "time_utc": "2026-11-22T02:00+00:00",
-      "close": 54220.9,
-      "volume_btc": 21.68831781
-    },
-    {
-      "time_utc": "2026-11-22T03:00+00:00",
-      "close": 54092.6,
-      "volume_btc": 20.08171459
-    },
-    {
-      "time_utc": "2026-11-22T04:00+00:00",
-      "close": 54078.3,
-      "volume_btc": 9.17964602
-    },
-    {
-      "time_utc": "2026-11-22T05:00+00:00",
-      "close": 53731.4,
-      "volume_btc": 7.32581926
-    },
-    {
-      "time_utc": "2026-11-22T06:00+00:00",
-      "close": 53920.1,
-      "volume_btc": 13.21604649
-    },
-    {
-      "time_utc": "2026-11-22T07:00+00:00",
-      "close": 53941.2,
-      "volume_btc": 19.45692427
-    },
-    {
-      "time_utc": "2026-11-22T08:00+00:00",
-      "close": 54556.6,
-      "volume_btc": 35.94377287
-    },
-    {
-      "time_utc": "2026-11-22T09:00+00:00",
-      "close": 55739.9,
-      "volume_btc": 50.47535886
-    },
-    {
-      "time_utc": "2026-11-22T10:00+00:00",
-      "close": 55523.6,
-      "volume_btc": 34.48706742
-    },
-    {
-      "time_utc": "2026-11-22T11:00+00:00",
-      "close": 55695.7,
-      "volume_btc": 23.28366598
-    },
-    {
-      "time_utc": "2026-11-22T12:00+00:00",
-      "close": 55479.3,
-      "volume_btc": 62.04735871
-    },
-    {
-      "time_utc": "2026-11-22T13:00+00:00",
-      "close": 55385.7,
-      "volume_btc": 24.58710887
-    },
     {
       "time_utc": "2026-11-22T14:00+00:00",
       "close": 55558.1,
@@ -849,28 +749,124 @@
       "time_utc": "2026-11-28T17:00+00:00",
       "close": 54316.2,
       "volume_btc": 21.48216364
+    },
+    {
+      "time_utc": "2026-11-28T18:00+00:00",
+      "close": 54388.6,
+      "volume_btc": 9.87764906
+    },
+    {
+      "time_utc": "2026-11-28T19:00+00:00",
+      "close": 54268.3,
+      "volume_btc": 4.45934659
+    },
+    {
+      "time_utc": "2026-11-28T20:00+00:00",
+      "close": 54229.9,
+      "volume_btc": 37.09620731
+    },
+    {
+      "time_utc": "2026-11-28T21:00+00:00",
+      "close": 54202.3,
+      "volume_btc": 7.98814375
+    },
+    {
+      "time_utc": "2026-11-28T22:00+00:00",
+      "close": 54317.3,
+      "volume_btc": 54.74890328
+    },
+    {
+      "time_utc": "2026-11-28T23:00+00:00",
+      "close": 54271.1,
+      "volume_btc": 4.06815638
+    },
+    {
+      "time_utc": "2026-11-29T00:00+00:00",
+      "close": 54149.6,
+      "volume_btc": 5.04211233
+    },
+    {
+      "time_utc": "2026-11-29T01:00+00:00",
+      "close": 54149.8,
+      "volume_btc": 3.50363534
+    },
+    {
+      "time_utc": "2026-11-29T02:00+00:00",
+      "close": 54251.9,
+      "volume_btc": 2.87381273
+    },
+    {
+      "time_utc": "2026-11-29T03:00+00:00",
+      "close": 54188.0,
+      "volume_btc": 5.40656775
+    },
+    {
+      "time_utc": "2026-11-29T04:00+00:00",
+      "close": 54225.5,
+      "volume_btc": 3.52392745
+    },
+    {
+      "time_utc": "2026-11-29T05:00+00:00",
+      "close": 54464.5,
+      "volume_btc": 4.26847207
+    },
+    {
+      "time_utc": "2026-11-29T06:00+00:00",
+      "close": 54380.7,
+      "volume_btc": 4.51027368
+    },
+    {
+      "time_utc": "2026-11-29T07:00+00:00",
+      "close": 54296.5,
+      "volume_btc": 3.95915479
+    },
+    {
+      "time_utc": "2026-11-29T08:00+00:00",
+      "close": 53702.7,
+      "volume_btc": 52.96215245
+    },
+    {
+      "time_utc": "2026-11-29T09:00+00:00",
+      "close": 53626.5,
+      "volume_btc": 20.79097439
+    },
+    {
+      "time_utc": "2026-11-29T10:00+00:00",
+      "close": 53519.9,
+      "volume_btc": 36.65730737
+    },
+    {
+      "time_utc": "2026-11-29T11:00+00:00",
+      "close": 54045.9,
+      "volume_btc": 18.72997978
+    },
+    {
+      "time_utc": "2026-11-29T12:00+00:00",
+      "close": 53913.0,
+      "volume_btc": 22.51981726
+    },
+    {
+      "time_utc": "2026-11-29T13:00+00:00",
+      "close": 54572.5,
+      "volume_btc": 82.65059879
     }
   ],
   "market_snapshot": {
     "source": "Kraken spot ticker",
     "pair": "BTC/EUR",
-    "observed_at_utc": "2026-11-28T18:57:38+00:00",
-    "last_eur": 54383.3,
-    "bid_eur": 54382.8,
-    "ask_eur": 54383.5,
-    "spread_pct": 1.287e-05,
-    "high_24h_eur": 55059.6,
-    "low_24h_eur": 53908.4,
-    "open_24h_eur": 54720.5,
-    "volume_24h_btc": 451.93068432,
-    "vwap_24h_eur": 54439.3623,
-    "trades_24h": 16146
+    "observed_at_utc": "2026-11-29T14:15:26+00:00",
+    "last_eur": 54480.4,
+    "bid_eur": 54520.8,
+    "ask_eur": 54523.3,
+    "spread_pct": 4.585e-05,
+    "high_24h_eur": 54961.4,
+    "low_24h_eur": 53280.0,
+    "open_24h_eur": 54271.0,
+    "volume_24h_btc": 467.97944086,
+    "vwap_24h_eur": 54142.23486,
+    "trades_24h": 18757
   },
   "prices": [
-    {
-      "date": "2024-12-08",
-      "close": 95578.5
-    },
     {
       "date": "2024-12-09",
       "close": 92350.5
@@ -3746,6 +3742,10 @@
     {
       "date": "2026-11-27",
       "close": 54720.6
+    },
+    {
+      "date": "2026-11-28",
+      "close": 54271.1
     }
   ],
   "status": "ok"
