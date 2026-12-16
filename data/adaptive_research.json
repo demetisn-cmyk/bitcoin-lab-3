@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T08:40:46.180439+00:00",
+  "generated_at_utc": "2026-12-16T01:12:34.502935+00:00",
   "method": "Chronological 60% initial training period; later validation origins spaced by horizon; each forecast uses data through its origin only; exact calendar targets and consecutive daily prices required.",
-  "matured_live_forecasts_evaluated": 22,
+  "matured_live_forecasts_evaluated": 23,
   "candidate_models": {
     "expanding_mean_v1": "Mean of all daily log returns available before the forecast origin."
   },
@@ -27,18 +27,18 @@
   "horizons": {
     "30": {
       "horizon_days": 30,
-      "validation_start": "2026-03-02",
-      "validation_end": "2026-11-27",
+      "validation_start": "2026-03-03",
+      "validation_end": "2026-11-28",
       "non_overlapping_n": 9,
       "current_model": "shrunk_trailing_mean_v1",
       "current_model_version": "1.0",
-      "current_mae_log_return": 0.11606034457917087,
-      "zero_baseline_mae_log_return": 0.11601025802442996,
+      "current_mae_log_return": 0.11620110247111419,
+      "zero_baseline_mae_log_return": 0.11615470774867381,
       "candidates": {
         "expanding_mean_v1": {
-          "mae_log_return": 0.11603241844428269,
-          "relative_mae_gain_vs_current": 0.00024061737012276085,
-          "relative_mae_gain_vs_zero": -0.00019102120993526767,
+          "mae_log_return": 0.11617883133269975,
+          "relative_mae_gain_vs_current": 0.00019166030219010371,
+          "relative_mae_gain_vs_zero": -0.00020768494444612853,
           "paired_sign_test_p_vs_current": 0.25390625,
           "paired_sign_test_p_vs_zero": 0.5,
           "wins_vs_current": 6,
@@ -47,26 +47,26 @@
         }
       },
       "matured_live_evaluation": {
-        "n": 22,
-        "model_mae_log_return": 0.34298052545454544,
-        "zero_baseline_mae_log_return": 0.3423721836363636,
-        "skill_vs_zero_mae": -0.0017768435850149533
+        "n": 23,
+        "model_mae_log_return": 0.3436906582608696,
+        "zero_baseline_mae_log_return": 0.3433873986956522,
+        "skill_vs_zero_mae": -0.0008831412170897668
       }
     },
     "90": {
       "horizon_days": 90,
-      "validation_start": "2026-03-02",
-      "validation_end": "2026-11-27",
+      "validation_start": "2026-03-03",
+      "validation_end": "2026-11-28",
       "non_overlapping_n": 3,
       "current_model": "shrunk_trailing_mean_v1",
       "current_model_version": "1.0",
-      "current_mae_log_return": 0.11724788727081716,
-      "zero_baseline_mae_log_return": 0.11670084178895766,
+      "current_mae_log_return": 0.11448869144559971,
+      "zero_baseline_mae_log_return": 0.11392053307780059,
       "candidates": {
         "expanding_mean_v1": {
-          "mae_log_return": 0.11715053582032087,
-          "relative_mae_gain_vs_current": 0.0008303045177387961,
-          "relative_mae_gain_vs_zero": -0.003853391496322134,
+          "mae_log_return": 0.11435002498173595,
+          "relative_mae_gain_vs_current": 0.0012111804416041476,
+          "relative_mae_gain_vs_zero": -0.0037701008969300127,
           "paired_sign_test_p_vs_current": 0.875,
           "paired_sign_test_p_vs_zero": 0.875,
           "wins_vs_current": 1,
@@ -6144,6 +6144,80 @@
         }
       },
       "matured_live_forecasts_evaluated": 22,
+      "model_versions": [
+        {
+          "model": "shrunk_trailing_mean_v1",
+          "version": "1.0",
+          "status": "active"
+        },
+        {
+          "model": "expanding_mean_v1",
+          "version": "1.0",
+          "status": "research_candidate"
+        }
+      ]
+    },
+    {
+      "generated_at_utc": "2026-12-16T01:12:34.502935+00:00",
+      "horizons": {
+        "30": {
+          "horizon_days": 30,
+          "validation_start": "2026-03-03",
+          "validation_end": "2026-11-28",
+          "non_overlapping_n": 9,
+          "current_model": "shrunk_trailing_mean_v1",
+          "current_model_version": "1.0",
+          "current_mae_log_return": 0.11620110247111419,
+          "zero_baseline_mae_log_return": 0.11615470774867381,
+          "candidates": {
+            "expanding_mean_v1": {
+              "mae_log_return": 0.11617883133269975,
+              "relative_mae_gain_vs_current": 0.00019166030219010371,
+              "relative_mae_gain_vs_zero": -0.00020768494444612853,
+              "paired_sign_test_p_vs_current": 0.25390625,
+              "paired_sign_test_p_vs_zero": 0.5,
+              "wins_vs_current": 6,
+              "wins_vs_zero": 5,
+              "recommendation": "retain_current_model"
+            }
+          },
+          "matured_live_evaluation": {
+            "n": 23,
+            "model_mae_log_return": 0.3436906582608696,
+            "zero_baseline_mae_log_return": 0.3433873986956522,
+            "skill_vs_zero_mae": -0.0008831412170897668
+          }
+        },
+        "90": {
+          "horizon_days": 90,
+          "validation_start": "2026-03-03",
+          "validation_end": "2026-11-28",
+          "non_overlapping_n": 3,
+          "current_model": "shrunk_trailing_mean_v1",
+          "current_model_version": "1.0",
+          "current_mae_log_return": 0.11448869144559971,
+          "zero_baseline_mae_log_return": 0.11392053307780059,
+          "candidates": {
+            "expanding_mean_v1": {
+              "mae_log_return": 0.11435002498173595,
+              "relative_mae_gain_vs_current": 0.0012111804416041476,
+              "relative_mae_gain_vs_zero": -0.0037701008969300127,
+              "paired_sign_test_p_vs_current": 0.875,
+              "paired_sign_test_p_vs_zero": 0.875,
+              "wins_vs_current": 1,
+              "wins_vs_zero": 1,
+              "recommendation": "retain_current_model"
+            }
+          },
+          "matured_live_evaluation": {
+            "n": 0,
+            "model_mae_log_return": null,
+            "zero_baseline_mae_log_return": null,
+            "skill_vs_zero_mae": null
+          }
+        }
+      },
+      "matured_live_forecasts_evaluated": 23,
       "model_versions": [
         {
           "model": "shrunk_trailing_mean_v1",
