@@ -8,33 +8,8 @@
   "intraday_status": "ok",
   "intraday_error": null,
   "hourly_source": "Kraken spot OHLC · 1h",
-  "hourly_updated_at": "2026-12-18T11:19:45+00:00",
+  "hourly_updated_at": "2026-12-18T16:46:27+00:00",
   "hourly_prices": [
-    {
-      "time_utc": "2026-12-11T11:00+00:00",
-      "close": 43351.8,
-      "volume_btc": 23.76819926
-    },
-    {
-      "time_utc": "2026-12-11T12:00+00:00",
-      "close": 43173.3,
-      "volume_btc": 16.35823572
-    },
-    {
-      "time_utc": "2026-12-11T13:00+00:00",
-      "close": 43087.3,
-      "volume_btc": 33.17986934
-    },
-    {
-      "time_utc": "2026-12-11T14:00+00:00",
-      "close": 42354.0,
-      "volume_btc": 104.91204191
-    },
-    {
-      "time_utc": "2026-12-11T15:00+00:00",
-      "close": 43290.1,
-      "volume_btc": 96.84046223
-    },
     {
       "time_utc": "2026-12-11T16:00+00:00",
       "close": 43297.5,
@@ -849,22 +824,47 @@
       "time_utc": "2026-12-18T10:00+00:00",
       "close": 41606.2,
       "volume_btc": 58.55301274
+    },
+    {
+      "time_utc": "2026-12-18T11:00+00:00",
+      "close": 41515.6,
+      "volume_btc": 148.45663939
+    },
+    {
+      "time_utc": "2026-12-18T12:00+00:00",
+      "close": 41364.6,
+      "volume_btc": 20.78756674
+    },
+    {
+      "time_utc": "2026-12-18T13:00+00:00",
+      "close": 41217.6,
+      "volume_btc": 83.51391445
+    },
+    {
+      "time_utc": "2026-12-18T14:00+00:00",
+      "close": 41901.6,
+      "volume_btc": 73.63943547
+    },
+    {
+      "time_utc": "2026-12-18T15:00+00:00",
+      "close": 42436.2,
+      "volume_btc": 86.46182711
     }
   ],
   "market_snapshot": {
     "source": "Kraken spot ticker",
     "pair": "BTC/EUR",
-    "observed_at_utc": "2026-12-18T11:19:45+00:00",
-    "last_eur": 41598.9,
-    "bid_eur": 41614.1,
-    "ask_eur": 41614.2,
-    "spread_pct": 2.4e-06,
+    "observed_at_utc": "2026-12-18T16:46:27+00:00",
+    "last_eur": 42733.6,
+    "bid_eur": 42742.3,
+    "ask_eur": 42742.8,
+    "spread_pct": 1.17e-05,
     "high_24h_eur": 43368.4,
-    "low_24h_eur": 41209.0,
+    "low_24h_eur": 40931.5,
     "open_24h_eur": 41729.1,
-    "volume_24h_btc": 1584.17111578,
-    "vwap_24h_eur": 42298.45009,
-    "trades_24h": 24801
+    "volume_24h_btc": 1300.57561123,
+    "vwap_24h_eur": 41996.47325,
+    "trades_24h": 24997
   },
   "prices": [
     {
