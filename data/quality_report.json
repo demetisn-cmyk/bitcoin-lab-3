@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "warn",
-  "generated_at_utc": "2026-12-23T12:19:55+00:00",
+  "generated_at_utc": "2026-12-23T17:54:39+00:00",
   "data_date": "2026-12-22",
   "source": "Kraken",
   "historical_observation_provenance": "unknown_before_observation_level_tracking",
