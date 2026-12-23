@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-22T12:42:28+00:00",
-  "data_start": "2025-01-01",
-  "data_end": "2026-12-21",
+  "generated_at_utc": "2026-12-23T12:19:54+00:00",
+  "data_start": "2025-01-02",
+  "data_end": "2026-12-22",
   "price_observations": 720,
   "lookback_returns": 180,
   "model_definitions": {
@@ -26,97 +26,97 @@
   "horizons": {
     "30": {
       "horizon_days": 30,
-      "sample_start": "2025-06-30",
-      "sample_end": "2026-12-21",
+      "sample_start": "2025-07-01",
+      "sample_end": "2026-12-22",
       "overlapping": {
         "zero_return_v1": {
           "n": 510,
-          "mae": 0.1115235698,
-          "rmse": 0.1500120437,
+          "mae": 0.1117076553,
+          "rmse": 0.1502228974,
           "directional_accuracy": null,
           "directional_n": 510,
-          "zero_baseline_mae": 0.1115235698,
-          "zero_baseline_rmse": 0.1500120437,
+          "zero_baseline_mae": 0.1117076553,
+          "zero_baseline_rmse": 0.1502228974,
           "skill_vs_zero_mae": 0.0,
           "units": "log-return (not simple percentage return)"
         },
         "historical_mean_180_v1": {
           "n": 510,
-          "mae": 0.1279536838,
-          "rmse": 0.1582601532,
-          "directional_accuracy": 0.439216,
+          "mae": 0.1280862659,
+          "rmse": 0.1583934857,
+          "directional_accuracy": 0.441176,
           "directional_n": 510,
-          "zero_baseline_mae": 0.1115235698,
-          "zero_baseline_rmse": 0.1500120437,
-          "skill_vs_zero_mae": -0.147324,
+          "zero_baseline_mae": 0.1117076553,
+          "zero_baseline_rmse": 0.1502228974,
+          "skill_vs_zero_mae": -0.14662,
           "units": "log-return (not simple percentage return)"
         },
         "shrunk_trailing_mean_v1.0": {
           "n": 510,
-          "mae": 0.1158094077,
-          "rmse": 0.1513811861,
-          "directional_accuracy": 0.439216,
+          "mae": 0.1159754669,
+          "rmse": 0.1515648082,
+          "directional_accuracy": 0.441176,
           "directional_n": 510,
-          "zero_baseline_mae": 0.1115235698,
-          "zero_baseline_rmse": 0.1500120437,
-          "skill_vs_zero_mae": -0.03843,
+          "zero_baseline_mae": 0.1117076553,
+          "zero_baseline_rmse": 0.1502228974,
+          "skill_vs_zero_mae": -0.038205,
           "units": "log-return (not simple percentage return)"
         },
         "momentum_30_v1": {
           "n": 510,
-          "mae": 0.1192958516,
-          "rmse": 0.1538291479,
-          "directional_accuracy": 0.480392,
+          "mae": 0.1192911263,
+          "rmse": 0.1538251909,
+          "directional_accuracy": 0.482353,
           "directional_n": 510,
-          "zero_baseline_mae": 0.1115235698,
-          "zero_baseline_rmse": 0.1500120437,
-          "skill_vs_zero_mae": -0.069692,
+          "zero_baseline_mae": 0.1117076553,
+          "zero_baseline_rmse": 0.1502228974,
+          "skill_vs_zero_mae": -0.067887,
           "units": "log-return (not simple percentage return)"
         }
       },
       "non_overlapping": {
         "zero_return_v1": {
           "n": 17,
-          "mae": 0.1073127907,
-          "rmse": 0.1381536752,
+          "mae": 0.1045136477,
+          "rmse": 0.1315421538,
           "directional_accuracy": null,
           "directional_n": 17,
-          "zero_baseline_mae": 0.1073127907,
-          "zero_baseline_rmse": 0.1381536752,
+          "zero_baseline_mae": 0.1045136477,
+          "zero_baseline_rmse": 0.1315421538,
           "skill_vs_zero_mae": 0.0,
           "units": "log-return (not simple percentage return)"
         },
         "historical_mean_180_v1": {
           "n": 17,
-          "mae": 0.1217030978,
-          "rmse": 0.148093779,
-          "directional_accuracy": 0.470588,
+          "mae": 0.1195501134,
+          "rmse": 0.1422296906,
+          "directional_accuracy": 0.411765,
           "directional_n": 17,
-          "zero_baseline_mae": 0.1073127907,
-          "zero_baseline_rmse": 0.1381536752,
-          "skill_vs_zero_mae": -0.134097,
+          "zero_baseline_mae": 0.1045136477,
+          "zero_baseline_rmse": 0.1315421538,
+          "skill_vs_zero_mae": -0.143871,
           "units": "log-return (not simple percentage return)"
         },
         "shrunk_trailing_mean_v1.0": {
           "n": 17,
-          "mae": 0.1100217235,
-          "rmse": 0.1401611167,
-          "directional_accuracy": 0.470588,
+          "mae": 0.1081224076,
+          "rmse": 0.1336847515,
+          "directional_accuracy": 0.411765,
           "directional_n": 17,
-          "zero_baseline_mae": 0.1073127907,
-          "zero_baseline_rmse": 0.1381536752,
-          "skill_vs_zero_mae": -0.025243,
+          "zero_baseline_mae": 0.1045136477,
+          "zero_baseline_rmse": 0.1315421538,
+          "skill_vs_zero_mae": -0.034529,
           "units": "log-return (not simple percentage return)"
         },
         "momentum_30_v1": {
           "n": 17,
-          "mae": 0.118813305,
-          "rmse": 0.1430646556,
+          "mae": 0.1158947752,
+          "rmse": 0.1356715495,
           "directional_accuracy": 0.529412,
           "directional_n": 17,
-          "zero_baseline_mae": 0.1073127907,
-          "zero_baseline_rmse": 0.1381536752,
-          "skill_vs_zero_mae": -0.107168,
+          "zero_baseline_mae": 0.1045136477,
+          "zero_baseline_rmse": 0.1315421538,
+          "skill_vs_zero_mae": -0.108896,
           "units": "log-return (not simple percentage return)"
         }
       },
@@ -125,28 +125,28 @@
         "nominal_coverage": 0.9,
         "status": "experimental_unvalidated",
         "n_evaluated": 421,
-        "realized_coverage": 0.638955,
-        "mean_interval_width_log_return": 0.3538749993,
+        "realized_coverage": 0.634204,
+        "mean_interval_width_log_return": 0.3524214952,
         "minimum_calibration_sample": 60,
         "warning": "Not calibrated probabilities; calibration samples overlap and coverage is descriptive."
       },
       "regimes": {
         "definition": "Trend uses 30-day cumulative log return thresholds ±2%; volatility compares trailing 30-day population standard deviation with trailing 180-day standard deviation (high >=1.25x, low <=0.75x, otherwise normal). Past-only and descriptive.",
         "groups": {
-          "flat_low_volatility": {
-            "n": 59,
-            "directional_correct": 19,
-            "directional_n": 59,
-            "mae_log_return": 0.1088403791,
-            "directional_accuracy": 0.322034,
-            "interpretation": "descriptive_only; small groups are not conclusive"
-          },
           "down_low_volatility": {
             "n": 50,
             "directional_correct": 26,
             "directional_n": 50,
             "mae_log_return": 0.1053068504,
             "directional_accuracy": 0.52,
+            "interpretation": "descriptive_only; small groups are not conclusive"
+          },
+          "flat_low_volatility": {
+            "n": 58,
+            "directional_correct": 19,
+            "directional_n": 58,
+            "mae_log_return": 0.1085592126,
+            "directional_accuracy": 0.327586,
             "interpretation": "descriptive_only; small groups are not conclusive"
           },
           "up_low_volatility": {
@@ -158,11 +158,11 @@
             "interpretation": "descriptive_only; small groups are not conclusive"
           },
           "down_normal_volatility": {
-            "n": 105,
-            "directional_correct": 54,
-            "directional_n": 105,
-            "mae_log_return": 0.1443378635,
-            "directional_accuracy": 0.514286,
+            "n": 106,
+            "directional_correct": 55,
+            "directional_n": 106,
+            "mae_log_return": 0.1449557919,
+            "directional_accuracy": 0.518868,
             "interpretation": "descriptive_only; small groups are not conclusive"
           },
           "up_normal_volatility": {
@@ -211,97 +211,97 @@
     },
     "90": {
       "horizon_days": 90,
-      "sample_start": "2025-06-30",
-      "sample_end": "2026-12-21",
+      "sample_start": "2025-07-01",
+      "sample_end": "2026-12-22",
       "overlapping": {
         "zero_return_v1": {
           "n": 450,
-          "mae": 0.2027719748,
-          "rmse": 0.2281244358,
+          "mae": 0.2037735022,
+          "rmse": 0.2293409965,
           "directional_accuracy": null,
           "directional_n": 450,
-          "zero_baseline_mae": 0.2027719748,
-          "zero_baseline_rmse": 0.2281244358,
+          "zero_baseline_mae": 0.2037735022,
+          "zero_baseline_rmse": 0.2293409965,
           "skill_vs_zero_mae": 0.0,
           "units": "log-return (not simple percentage return)"
         },
         "historical_mean_180_v1": {
           "n": 450,
-          "mae": 0.2483024291,
-          "rmse": 0.2907132696,
+          "mae": 0.2495802453,
+          "rmse": 0.2922093158,
           "directional_accuracy": 0.393333,
           "directional_n": 450,
-          "zero_baseline_mae": 0.2027719748,
-          "zero_baseline_rmse": 0.2281244358,
-          "skill_vs_zero_mae": -0.22454,
+          "zero_baseline_mae": 0.2037735022,
+          "zero_baseline_rmse": 0.2293409965,
+          "skill_vs_zero_mae": -0.224792,
           "units": "log-return (not simple percentage return)"
         },
         "shrunk_trailing_mean_v1.0": {
           "n": 450,
-          "mae": 0.2085200318,
-          "rmse": 0.2422957505,
+          "mae": 0.2096182603,
+          "rmse": 0.2436518752,
           "directional_accuracy": 0.393333,
           "directional_n": 450,
-          "zero_baseline_mae": 0.2027719748,
-          "zero_baseline_rmse": 0.2281244358,
-          "skill_vs_zero_mae": -0.028347,
+          "zero_baseline_mae": 0.2037735022,
+          "zero_baseline_rmse": 0.2293409965,
+          "skill_vs_zero_mae": -0.028683,
           "units": "log-return (not simple percentage return)"
         },
         "momentum_30_v1": {
           "n": 450,
-          "mae": 0.2485787016,
-          "rmse": 0.2922830261,
+          "mae": 0.2497592393,
+          "rmse": 0.2936256344,
           "directional_accuracy": 0.386667,
           "directional_n": 450,
-          "zero_baseline_mae": 0.2027719748,
-          "zero_baseline_rmse": 0.2281244358,
-          "skill_vs_zero_mae": -0.225903,
+          "zero_baseline_mae": 0.2037735022,
+          "zero_baseline_rmse": 0.2293409965,
+          "skill_vs_zero_mae": -0.225671,
           "units": "log-return (not simple percentage return)"
         }
       },
       "non_overlapping": {
         "zero_return_v1": {
           "n": 5,
-          "mae": 0.1995749312,
-          "rmse": 0.2275855232,
+          "mae": 0.2084506102,
+          "rmse": 0.2323488353,
           "directional_accuracy": null,
           "directional_n": 5,
-          "zero_baseline_mae": 0.1995749312,
-          "zero_baseline_rmse": 0.2275855232,
+          "zero_baseline_mae": 0.2084506102,
+          "zero_baseline_rmse": 0.2323488353,
           "skill_vs_zero_mae": 0.0,
           "units": "log-return (not simple percentage return)"
         },
         "historical_mean_180_v1": {
           "n": 5,
-          "mae": 0.2479019136,
-          "rmse": 0.2981758491,
+          "mae": 0.2719930365,
+          "rmse": 0.3133429015,
           "directional_accuracy": 0.4,
           "directional_n": 5,
-          "zero_baseline_mae": 0.1995749312,
-          "zero_baseline_rmse": 0.2275855232,
-          "skill_vs_zero_mae": -0.24215,
+          "zero_baseline_mae": 0.2084506102,
+          "zero_baseline_rmse": 0.2323488353,
+          "skill_vs_zero_mae": -0.304832,
           "units": "log-return (not simple percentage return)"
         },
         "shrunk_trailing_mean_v1.0": {
           "n": 5,
-          "mae": 0.1939774291,
-          "rmse": 0.2440860389,
+          "mae": 0.2072521349,
+          "rmse": 0.2526079905,
           "directional_accuracy": 0.4,
           "directional_n": 5,
-          "zero_baseline_mae": 0.1995749312,
-          "zero_baseline_rmse": 0.2275855232,
-          "skill_vs_zero_mae": 0.028047,
+          "zero_baseline_mae": 0.2084506102,
+          "zero_baseline_rmse": 0.2323488353,
+          "skill_vs_zero_mae": 0.005749,
           "units": "log-return (not simple percentage return)"
         },
         "momentum_30_v1": {
           "n": 5,
-          "mae": 0.2435666478,
-          "rmse": 0.3032731809,
+          "mae": 0.2581509754,
+          "rmse": 0.304647493,
           "directional_accuracy": 0.2,
           "directional_n": 5,
-          "zero_baseline_mae": 0.1995749312,
-          "zero_baseline_rmse": 0.2275855232,
-          "skill_vs_zero_mae": -0.220427,
+          "zero_baseline_mae": 0.2084506102,
+          "zero_baseline_rmse": 0.2323488353,
+          "skill_vs_zero_mae": -0.238428,
           "units": "log-return (not simple percentage return)"
         }
       },
@@ -311,27 +311,27 @@
         "status": "experimental_unvalidated",
         "n_evaluated": 301,
         "realized_coverage": 0.55814,
-        "mean_interval_width_log_return": 0.4389551417,
+        "mean_interval_width_log_return": 0.4387384898,
         "minimum_calibration_sample": 60,
         "warning": "Not calibrated probabilities; calibration samples overlap and coverage is descriptive."
       },
       "regimes": {
         "definition": "Trend uses 30-day cumulative log return thresholds ±2%; volatility compares trailing 30-day population standard deviation with trailing 180-day standard deviation (high >=1.25x, low <=0.75x, otherwise normal). Past-only and descriptive.",
         "groups": {
-          "flat_low_volatility": {
-            "n": 57,
-            "directional_correct": 11,
-            "directional_n": 57,
-            "mae_log_return": 0.2152655256,
-            "directional_accuracy": 0.192982,
-            "interpretation": "descriptive_only; small groups are not conclusive"
-          },
           "down_low_volatility": {
             "n": 44,
             "directional_correct": 2,
             "directional_n": 44,
             "mae_log_return": 0.2054350675,
             "directional_accuracy": 0.045455,
+            "interpretation": "descriptive_only; small groups are not conclusive"
+          },
+          "flat_low_volatility": {
+            "n": 56,
+            "directional_correct": 11,
+            "directional_n": 56,
+            "mae_log_return": 0.2181643781,
+            "directional_accuracy": 0.196429,
             "interpretation": "descriptive_only; small groups are not conclusive"
           },
           "up_low_volatility": {
@@ -351,11 +351,11 @@
             "interpretation": "descriptive_only; small groups are not conclusive"
           },
           "up_normal_volatility": {
-            "n": 69,
+            "n": 70,
             "directional_correct": 32,
-            "directional_n": 69,
-            "mae_log_return": 0.223148782,
-            "directional_accuracy": 0.463768,
+            "directional_n": 70,
+            "mae_log_return": 0.2277771222,
+            "directional_accuracy": 0.457143,
             "interpretation": "descriptive_only; small groups are not conclusive"
           },
           "flat_normal_volatility": {
