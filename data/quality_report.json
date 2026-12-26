@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "status": "warn",
-  "generated_at_utc": "2026-12-25T17:46:04+00:00",
-  "data_date": "2026-12-24",
+  "generated_at_utc": "2026-12-26T11:41:33+00:00",
+  "data_date": "2026-12-25",
   "source": "Kraken",
   "historical_observation_provenance": "unknown_before_observation_level_tracking",
   "checks": {
     "price_observations": 720,
     "valid_price_observations": 720,
-    "forecast_records": 126,
+    "forecast_records": 128,
     "max_staleness_days": 3,
     "implausible_jump_warning_threshold": 0.25
   },
